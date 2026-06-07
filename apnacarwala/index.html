@@ -1,0 +1,1218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Apna Carwala | Car Body Work, Painting & Mechanical Services in Greater Noida</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #ffffff;
+      color: #111;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .topbar {
+      background:
+        radial-gradient(circle at 10% 50%, rgba(227, 38, 46, 0.35), transparent 24%),
+        linear-gradient(90deg, #050505, #1b0506, #050505);
+      color: white;
+      padding: 12px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 18px;
+      font-size: 14px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .topbar-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .top-badge {
+      background: rgba(227, 38, 46, 0.18);
+      border: 1px solid rgba(255,255,255,0.18);
+      color: #fff;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .topbar p {
+      color: #e7e7e7;
+      margin: 0;
+    }
+
+    .topbar-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .topbar-right a {
+      background: #e3262e;
+      color: white;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-weight: bold;
+      box-shadow: 0 8px 20px rgba(227, 38, 46, 0.3);
+      white-space: nowrap;
+    }
+
+    .topbar-right a:last-child {
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+
+    header {
+      height: 78px;
+      padding: 0 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid #eee;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 23px;
+      font-weight: 900;
+    }
+
+    .logo span {
+      background: #e3262e;
+      color: white;
+      width: 44px;
+      height: 44px;
+      display: grid;
+      place-items: center;
+      border-radius: 13px;
+      box-shadow: 0 10px 25px rgba(227, 38, 46, 0.35);
+    }
+
+    nav {
+      display: flex;
+      gap: 28px;
+      font-weight: 700;
+    }
+
+    nav a:hover {
+      color: #e3262e;
+    }
+
+    .header-btn,
+    .primary-btn {
+      background: #e3262e;
+      color: white;
+      padding: 13px 20px;
+      border-radius: 999px;
+      font-weight: bold;
+      border: none;
+      cursor: pointer;
+      display: inline-block;
+      box-shadow: 0 14px 30px rgba(227, 38, 46, 0.3);
+      transition: 0.25s;
+    }
+
+    .header-btn:hover,
+    .primary-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 18px 40px rgba(227, 38, 46, 0.4);
+    }
+
+    .secondary-btn {
+      background: white;
+      color: #111;
+      padding: 13px 20px;
+      border-radius: 999px;
+      font-weight: bold;
+      border: 1px solid #ddd;
+      display: inline-block;
+      transition: 0.25s;
+    }
+
+    .secondary-btn:hover {
+      color: #e3262e;
+      border-color: #e3262e;
+      transform: translateY(-3px);
+    }
+
+    .hero {
+      min-height: 720px;
+      padding: 85px 7%;
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 45px;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      color: white;
+      background: #111;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      animation: heroSlider 15s infinite;
+      z-index: 0;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(90deg, rgba(0,0,0,0.88), rgba(0,0,0,0.52), rgba(0,0,0,0.82)),
+        radial-gradient(circle at 80% 20%, rgba(227,38,46,0.45), transparent 32%);
+      z-index: 1;
+    }
+
+    @keyframes heroSlider {
+      0%, 30% {
+        background-image: url("apnacarwala1.jpg");
+        transform: scale(1);
+      }
+
+      33%, 63% {
+        background-image: url("apnacarwala2.jpg");
+        transform: scale(1.04);
+      }
+
+      66%, 100% {
+        background-image: url("apnacarwala3.jpg");
+        transform: scale(1.08);
+      }
+    }
+
+    .hero > div {
+      position: relative;
+      z-index: 2;
+    }
+
+    .tag {
+      display: inline-block;
+      background: rgba(227, 38, 46, 0.16);
+      color: white;
+      border: 1px solid rgba(255,255,255,0.25);
+      padding: 8px 16px;
+      border-radius: 30px;
+      font-weight: bold;
+      margin-bottom: 18px;
+      backdrop-filter: blur(8px);
+    }
+
+    .hero h1 {
+      font-size: 64px;
+      line-height: 1.02;
+      margin-bottom: 20px;
+      letter-spacing: -2px;
+      animation: slideUp 0.8s ease both;
+    }
+
+    .hero h1 span {
+      color: #ff3d45;
+    }
+
+    .hero p {
+      font-size: 18px;
+      color: #e5e5e5;
+      max-width: 660px;
+      margin-bottom: 30px;
+      animation: slideUp 1s ease both;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 35px;
+      animation: slideUp 1.15s ease both;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      animation: slideUp 1.3s ease both;
+    }
+
+    .stats div {
+      background: rgba(255,255,255,0.11);
+      border: 1px solid rgba(255,255,255,0.18);
+      border-radius: 18px;
+      padding: 18px;
+      backdrop-filter: blur(12px);
+    }
+
+    .stats h3 {
+      font-size: 20px;
+      color: white;
+    }
+
+    .stats p {
+      color: #ddd;
+      font-size: 14px;
+      margin: 0;
+    }
+
+    @keyframes slideUp {
+      from {
+        opacity: 0;
+        transform: translateY(34px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .booking-card {
+      background: rgba(18,18,18,0.88);
+      color: white;
+      padding: 36px;
+      border-radius: 30px;
+      border: 1px solid rgba(255,255,255,0.16);
+      box-shadow: 0 35px 90px rgba(0,0,0,0.42);
+      backdrop-filter: blur(16px);
+      position: relative;
+      overflow: hidden;
+      animation: floatCard 4s ease-in-out infinite;
+    }
+
+    @keyframes floatCard {
+      0%, 100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-12px);
+      }
+    }
+
+    .booking-card::after {
+      content: "";
+      position: absolute;
+      width: 210px;
+      height: 210px;
+      right: -85px;
+      bottom: -85px;
+      background: #e3262e;
+      border-radius: 50%;
+      opacity: 0.8;
+    }
+
+    .booking-card > * {
+      position: relative;
+      z-index: 2;
+    }
+
+    .booking-card .car {
+      font-size: 86px;
+      margin-bottom: 8px;
+    }
+
+    .booking-card h2 {
+      font-size: 31px;
+      margin-bottom: 8px;
+    }
+
+    .booking-card p {
+      color: #ccc;
+      margin-bottom: 20px;
+    }
+
+    form {
+      display: grid;
+      gap: 12px;
+    }
+
+    input,
+    select {
+      width: 100%;
+      padding: 15px;
+      border-radius: 13px;
+      border: none;
+      font-size: 15px;
+      outline: none;
+    }
+
+    form button {
+      background: #e3262e;
+      color: white;
+      padding: 15px;
+      border: none;
+      border-radius: 13px;
+      font-weight: bold;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    section {
+      padding: 82px 7%;
+    }
+
+    .section-title {
+      max-width: 780px;
+      margin-bottom: 40px;
+    }
+
+    .section-title h2 {
+      font-size: 46px;
+      line-height: 1.08;
+      margin-bottom: 10px;
+      letter-spacing: -1px;
+    }
+
+    .section-title p {
+      color: #666;
+      font-size: 17px;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(45px);
+      transition: 0.75s ease;
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .service-card {
+      border: 1px solid #eee;
+      border-radius: 24px;
+      padding: 30px;
+      background: white;
+      transition: 0.28s;
+      position: relative;
+      overflow: hidden;
+      min-height: 235px;
+      box-shadow: 0 12px 34px rgba(0,0,0,0.04);
+    }
+
+    .service-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(227,38,46,0.1), transparent 55%);
+      opacity: 0;
+      transition: 0.28s;
+    }
+
+    .service-card:hover::before {
+      opacity: 1;
+    }
+
+    .service-card:hover {
+      transform: translateY(-9px);
+      box-shadow: 0 28px 65px rgba(0,0,0,0.12);
+      border-color: #ffd2d2;
+    }
+
+    .service-card span {
+      font-size: 40px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .service-card h3 {
+      margin: 13px 0 8px;
+      font-size: 23px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .service-card p {
+      color: #666;
+      position: relative;
+      z-index: 1;
+    }
+
+    .why-section,
+    .location-section,
+    .faq {
+      background: #f7f7f7;
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .why-card {
+      background: white;
+      border: 1px solid #eee;
+      border-radius: 22px;
+      padding: 26px;
+      box-shadow: 0 14px 38px rgba(0,0,0,0.05);
+      transition: 0.25s;
+    }
+
+    .why-card:hover {
+      transform: translateY(-6px);
+    }
+
+    .why-card h3 {
+      margin-bottom: 8px;
+      font-size: 20px;
+    }
+
+    .why-card p {
+      color: #666;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: 1.3fr 0.85fr 0.85fr;
+      gap: 20px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 330px;
+      object-fit: cover;
+      border-radius: 26px;
+      border: 1px solid #ddd;
+      box-shadow: 0 22px 55px rgba(0,0,0,0.14);
+      transition: 0.3s;
+      filter: saturate(1.08) contrast(1.02);
+    }
+
+    .gallery img:first-child {
+      height: 430px;
+      grid-row: span 2;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.025);
+      filter: saturate(1.18) contrast(1.05);
+    }
+
+    .location-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .map iframe {
+      width: 100%;
+      height: 440px;
+      border: none;
+      border-radius: 26px;
+      box-shadow: 0 22px 55px rgba(0,0,0,0.13);
+    }
+
+    .address-card {
+      background: white;
+      padding: 32px;
+      border-radius: 26px;
+      border: 1px solid #eee;
+      box-shadow: 0 18px 45px rgba(0,0,0,0.08);
+    }
+
+    .address-card h3 {
+      font-size: 33px;
+      margin-bottom: 10px;
+    }
+
+    .address-card p {
+      color: #666;
+      margin-bottom: 16px;
+    }
+
+    .address-card ul {
+      padding-left: 20px;
+      margin-bottom: 24px;
+      color: #555;
+    }
+
+    .contact-banner {
+      margin: 82px 7%;
+      padding: 48px;
+      border-radius: 32px;
+      background:
+        radial-gradient(circle at 90% 10%, rgba(227,38,46,0.58), transparent 30%),
+        linear-gradient(135deg, #141414, #2e0507);
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      gap: 22px;
+      align-items: center;
+      box-shadow: 0 28px 75px rgba(0,0,0,0.28);
+    }
+
+    .contact-banner h2 {
+      font-size: 38px;
+      margin-bottom: 8px;
+    }
+
+    .contact-banner p {
+      color: #ddd;
+    }
+
+    .contact-buttons {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    details {
+      background: white;
+      border: 1px solid #eee;
+      border-radius: 17px;
+      padding: 20px 23px;
+      margin-bottom: 12px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.045);
+    }
+
+    summary {
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 17px;
+    }
+
+    details p {
+      color: #666;
+      margin-top: 10px;
+    }
+
+    footer {
+      background:
+        radial-gradient(circle at 12% 20%, rgba(227, 38, 46, 0.28), transparent 24%),
+        radial-gradient(circle at 90% 90%, rgba(227, 38, 46, 0.18), transparent 24%),
+        linear-gradient(135deg, #080808, #141414);
+      color: white;
+      padding: 70px 7% 24px;
+    }
+
+    .footer-main {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+      gap: 34px;
+      align-items: start;
+    }
+
+    .footer-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .footer-logo span {
+      width: 46px;
+      height: 46px;
+      background: #e3262e;
+      color: white;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      font-weight: 900;
+      box-shadow: 0 12px 28px rgba(227, 38, 46, 0.35);
+    }
+
+    .footer-logo h2 {
+      font-size: 27px;
+    }
+
+    .footer-brand p {
+      color: #cfcfcf;
+      max-width: 430px;
+      margin-bottom: 18px;
+    }
+
+    .footer-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .footer-tags span {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.13);
+      color: #e6e6e6;
+      padding: 7px 10px;
+      border-radius: 999px;
+      font-size: 13px;
+    }
+
+    .footer-box h3,
+    .footer-contact h3 {
+      margin-bottom: 16px;
+      font-size: 19px;
+    }
+
+    .footer-box a,
+    .footer-contact a {
+      color: #bfbfbf;
+      display: block;
+      margin-bottom: 10px;
+      transition: 0.2s;
+    }
+
+    .footer-box a:hover,
+    .footer-contact a:hover {
+      color: white;
+      transform: translateX(4px);
+    }
+
+    .contact-line {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.09);
+      padding: 12px 14px;
+      border-radius: 14px;
+      margin-bottom: 10px;
+    }
+
+    .contact-line b {
+      display: block;
+      color: white;
+      margin-bottom: 3px;
+      font-size: 14px;
+    }
+
+    .contact-line a {
+      margin: 0;
+      color: #cfcfcf;
+    }
+
+    .footer-map-btn {
+      background: #e3262e;
+      color: white !important;
+      padding: 13px 17px;
+      border-radius: 999px;
+      font-weight: bold;
+      margin-top: 14px;
+      text-align: center;
+      box-shadow: 0 14px 32px rgba(227, 38, 46, 0.3);
+    }
+
+    .footer-map-btn:hover {
+      transform: translateY(-3px) !important;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.1);
+      margin-top: 45px;
+      padding-top: 20px;
+      display: flex;
+      justify-content: space-between;
+      gap: 14px;
+      color: #999;
+      font-size: 14px;
+    }
+
+    @media (max-width: 950px) {
+      nav {
+        display: none;
+      }
+
+      .hero,
+      .location-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .services,
+      .gallery {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .gallery img:first-child {
+        height: 330px;
+        grid-row: auto;
+      }
+
+      .why-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .contact-banner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .footer-main {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .topbar {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .topbar-left,
+      .topbar-right {
+        justify-content: center;
+      }
+
+      .topbar-right {
+        flex-wrap: wrap;
+      }
+
+      header {
+        padding: 0 18px;
+      }
+
+      .header-btn {
+        display: none;
+      }
+
+      .hero,
+      section {
+        padding-left: 18px;
+        padding-right: 18px;
+      }
+
+      .hero {
+        min-height: auto;
+        padding-top: 70px;
+        padding-bottom: 70px;
+      }
+
+      .hero h1 {
+        font-size: 43px;
+      }
+
+      .stats,
+      .services,
+      .why-grid,
+      .gallery,
+      .footer-main {
+        grid-template-columns: 1fr;
+      }
+
+      .gallery img,
+      .gallery img:first-child {
+        height: 270px;
+      }
+
+      .contact-banner {
+        margin-left: 18px;
+        margin-right: 18px;
+        padding: 32px;
+      }
+
+      .section-title h2 {
+        font-size: 36px;
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="topbar">
+    <div class="topbar-left">
+      <span class="top-badge">Greater Noida Workshop</span>
+      <p>Premium car body work, painting, accessories, balancing, mechanical repairs & modifications</p>
+    </div>
+
+    <div class="topbar-right">
+      <a href="tel:08285705758">Call: 082857 05758</a>
+      <a href="https://wa.me/918285705758" target="_blank">WhatsApp</a>
+    </div>
+  </div>
+
+  <header>
+    <a href="#" class="logo">
+      <span>AC</span>
+      Apna Carwala
+    </a>
+
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#photos">Photos</a>
+      <a href="#location">Location</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a class="header-btn" href="https://wa.me/918285705758" target="_blank">WhatsApp</a>
+  </header>
+
+  <section class="hero">
+    <div>
+      <span class="tag">Greater Noida, UP</span>
+
+      <h1>Car Body Work, Painting & <span>Modifications</span> Near You</h1>
+
+      <p>
+        Apna Carwala is a trusted car workshop in Greater Noida.
+        We provide body painting, body job, wheel balancing, car accessories,
+        mechanical work and car modifications for all major car brands.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="tel:08285705758" class="primary-btn">Call for Booking</a>
+        <a href="#location" class="secondary-btn">View Location</a>
+      </div>
+
+      <div class="stats">
+        <div>
+          <h3>Body Work</h3>
+          <p>Painting & repair</p>
+        </div>
+
+        <div>
+          <h3>Accessories</h3>
+          <p>Fitting & upgrades</p>
+        </div>
+
+        <div>
+          <h3>Mechanical</h3>
+          <p>Repair support</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="booking-card">
+      <div class="car">🚗</div>
+
+      <h2>Book Your Car Work</h2>
+
+      <p>Fill your details and send them directly on WhatsApp.</p>
+
+      <form onsubmit="sendWhatsApp(event)">
+        <input id="name" type="text" placeholder="Your Name" required />
+        <input id="car" type="text" placeholder="Car Model e.g. Swift, i20, Creta" required />
+        <input id="phone" type="tel" placeholder="Phone Number" required />
+
+        <select id="service">
+          <option>Body Painting</option>
+          <option>Body Job</option>
+          <option>Wheel Balancing</option>
+          <option>Accessories</option>
+          <option>Mechanical Work</option>
+          <option>Car Modifications</option>
+        </select>
+
+        <button type="submit">Send on WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="services" class="reveal">
+    <div class="section-title">
+      <h2>Our Car Services</h2>
+      <p>
+        Apna Carwala provides complete car body work, painting, accessories,
+        balancing, mechanical work and modifications in Greater Noida.
+      </p>
+    </div>
+
+    <div class="services">
+      <div class="service-card">
+        <span>🎨</span>
+        <h3>Body Painting</h3>
+        <p>Car body paint, bumper paint, panel painting, scratch repair, touch-up work and colour matching.</p>
+      </div>
+
+      <div class="service-card">
+        <span>🔨</span>
+        <h3>Body Job</h3>
+        <p>Denting, accidental repair, panel fitting, bumper repair, body line correction and full body repair work.</p>
+      </div>
+
+      <div class="service-card">
+        <span>⚙️</span>
+        <h3>Wheel Balancing</h3>
+        <p>Wheel balancing, alignment support, tyre fitting, vibration correction and smooth driving support.</p>
+      </div>
+
+      <div class="service-card">
+        <span>💡</span>
+        <h3>Car Accessories</h3>
+        <p>Car lights, seat covers, mats, music system, camera, sensors, horns and other accessory fitting.</p>
+      </div>
+
+      <div class="service-card">
+        <span>🔧</span>
+        <h3>Mechanical Work</h3>
+        <p>Engine diagnosis, suspension work, clutch, brakes, servicing support and general mechanical repair.</p>
+      </div>
+
+      <div class="service-card">
+        <span>🚘</span>
+        <h3>Car Modifications</h3>
+        <p>Custom styling, exterior upgrades, lighting upgrades, body kit support and modification work.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="why-section reveal">
+    <div class="section-title">
+      <h2>Why Choose Apna Carwala?</h2>
+      <p>Simple, honest and local car work for Greater Noida customers.</p>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-card">
+        <h3>Body Work Experts</h3>
+        <p>Good support for denting, painting, bumper repair and body jobs.</p>
+      </div>
+
+      <div class="why-card">
+        <h3>Modification Support</h3>
+        <p>Upgrade your car with accessories, lights and styling work.</p>
+      </div>
+
+      <div class="why-card">
+        <h3>Mechanical Help</h3>
+        <p>Get mechanical inspection and repair support at the workshop.</p>
+      </div>
+
+      <div class="why-card">
+        <h3>Easy Location</h3>
+        <p>Customers can directly open Google Maps and visit the workshop.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="photos" class="reveal">
+    <div class="section-title">
+      <h2>Workshop Photos</h2>
+      <p>Real photos of Apna Carwala workshop, car work and services.</p>
+    </div>
+
+    <div class="gallery">
+      <img src="apnacarwala1.jpg" alt="Apna Carwala workshop photo 1">
+      <img src="apnacarwala2.jpg" alt="Apna Carwala workshop photo 2">
+      <img src="apnacarwala3.jpg" alt="Apna Carwala workshop photo 3">
+    </div>
+  </section>
+
+  <section id="location" class="location-section reveal">
+    <div class="section-title">
+      <h2>Visit Our Workshop</h2>
+      <p>Apna Carwala, Greater Noida, Uttar Pradesh</p>
+    </div>
+
+    <div class="location-grid">
+      <div class="map">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3504.2827297708377!2d77.45065439999999!3d28.5612716!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cef783044821f%3A0x6e4a9b6c93fcf075!2sAPNA%20CARWALA!5e0!3m2!1sen!2sin!4v1780817117557!5m2!1sen!2sin"
+          loading="lazy"
+          allowfullscreen=""
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+
+      <div class="address-card">
+        <h3>Apna Carwala</h3>
+
+        <p>
+          Car body work, painting, accessories, balancing, mechanical and modification workshop
+          located in Greater Noida, Uttar Pradesh.
+        </p>
+
+        <ul>
+          <li>Body painting and body job</li>
+          <li>Wheel balancing support</li>
+          <li>Car accessories fitting</li>
+          <li>Mechanical work and modifications</li>
+          <li>Easy Google Maps navigation</li>
+        </ul>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=APNA%20CARWALA%20Greater%20Noida"
+           target="_blank"
+           class="primary-btn">
+          Open in Google Maps
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <div id="contact" class="contact-banner reveal">
+    <div>
+      <h2>Need car work in Greater Noida?</h2>
+      <p>Call or WhatsApp Apna Carwala and book your visit today.</p>
+    </div>
+
+    <div class="contact-buttons">
+      <a href="tel:08285705758" class="primary-btn">Call Now</a>
+      <a href="https://wa.me/918285705758" target="_blank" class="secondary-btn">WhatsApp</a>
+    </div>
+  </div>
+
+  <section class="faq reveal">
+    <div class="section-title">
+      <h2>Frequently Asked Questions</h2>
+    </div>
+
+    <details open>
+      <summary>Where is Apna Carwala located?</summary>
+      <p>Apna Carwala is located in Greater Noida, Uttar Pradesh. You can open the exact location from the Google Maps section above.</p>
+    </details>
+
+    <details>
+      <summary>What services does Apna Carwala provide?</summary>
+      <p>Apna Carwala provides body painting, body job, wheel balancing, accessories, mechanical work and car modifications.</p>
+    </details>
+
+    <details>
+      <summary>Can customers contact on WhatsApp?</summary>
+      <p>Yes, the booking form sends customer details directly to WhatsApp.</p>
+    </details>
+  </section>
+
+  <footer>
+    <div class="footer-main">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span>AC</span>
+          <h2>Apna Carwala</h2>
+        </div>
+
+        <p>
+          Apna Carwala is a car body work, painting, accessories, balancing,
+          mechanical repair and modification workshop in Greater Noida, Uttar Pradesh.
+        </p>
+
+        <div class="footer-tags">
+          <span>Body Painting</span>
+          <span>Accessories</span>
+          <span>Mechanical</span>
+          <span>Modifications</span>
+        </div>
+      </div>
+
+      <div class="footer-box">
+        <h3>Workshop Services</h3>
+        <a href="#services">Body Painting</a>
+        <a href="#services">Body Job</a>
+        <a href="#services">Wheel Balancing</a>
+        <a href="#services">Car Accessories</a>
+        <a href="#services">Mechanical Work</a>
+        <a href="#services">Car Modifications</a>
+      </div>
+
+      <div class="footer-box">
+        <h3>Quick Links</h3>
+        <a href="#services">Our Services</a>
+        <a href="#photos">Workshop Photos</a>
+        <a href="#location">Google Maps Location</a>
+        <a href="#contact">Contact Us</a>
+      </div>
+
+      <div class="footer-contact">
+        <h3>Contact Workshop</h3>
+
+        <div class="contact-line">
+          <b>Phone</b>
+          <a href="tel:08285705758">082857 05758</a>
+        </div>
+
+        <div class="contact-line">
+          <b>WhatsApp</b>
+          <a href="https://wa.me/918285705758" target="_blank">Chat on WhatsApp</a>
+        </div>
+
+        <div class="contact-line">
+          <b>Location</b>
+          <a href="https://www.google.com/maps/search/?api=1&query=APNA%20CARWALA%20Greater%20Noida" target="_blank">
+            Greater Noida, Uttar Pradesh
+          </a>
+        </div>
+
+        <a class="footer-map-btn" href="https://www.google.com/maps/search/?api=1&query=APNA%20CARWALA%20Greater%20Noida" target="_blank">
+          Open Google Maps
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Apna Carwala. All rights reserved.</p>
+      <p>Car workshop in Greater Noida, UP</p>
+    </div>
+  </footer>
+
+  <script>
+    function sendWhatsApp(event) {
+      event.preventDefault();
+
+      const name = document.getElementById("name").value;
+      const car = document.getElementById("car").value;
+      const phone = document.getElementById("phone").value;
+      const service = document.getElementById("service").value;
+
+      const shopNumber = "918285705758";
+
+      const message =
+        "Hello Apna Carwala, I want to book car work.%0A%0A" +
+        "Name: " + name + "%0A" +
+        "Car: " + car + "%0A" +
+        "Phone: " + phone + "%0A" +
+        "Service: " + service + "%0A" +
+        "Location: Greater Noida, UP";
+
+      window.open("https://wa.me/" + shopNumber + "?text=" + message, "_blank");
+    }
+
+    const revealElements = document.querySelectorAll(".reveal");
+
+    function revealOnScroll() {
+      revealElements.forEach(function (element) {
+        const windowHeight = window.innerHeight;
+        const elementTop = element.getBoundingClientRect().top;
+        const revealPoint = 120;
+
+        if (elementTop < windowHeight - revealPoint) {
+          element.classList.add("active");
+        }
+      });
+    }
+
+    window.addEventListener("scroll", revealOnScroll);
+    window.addEventListener("load", revealOnScroll);
+  </script>
+
+</body>
+</html>
